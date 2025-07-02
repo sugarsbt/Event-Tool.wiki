@@ -7,7 +7,7 @@ You can install the latest version at https://www.python.org/downloads/.
 Then, you need to install the Python VS Code extension, assuming you're on VS Code. https://marketplace.visualstudio.com/items?itemName=ms-python.python
 If not, search around to see how to use and run Python files for your coding program.
 
-Download the zipped file from Nexus. Extract the file anywhere (doesn't matter where since this is not a mod), and open the folder in VS Code or the program of your choice.
+Download the zipped file from [Nexus](https://www.nexusmods.com/stardewvalley/mods/35281). Extract the file anywhere (doesn't matter where since this is not a mod), and open the folder in VS Code or the program of your choice.
 
 Open main.py in the folder. First, to test that it works, run the program. 
 It should say in the terminal:
